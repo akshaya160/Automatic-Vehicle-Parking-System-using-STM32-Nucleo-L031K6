@@ -175,7 +175,7 @@ while (1)
 ```
 
 ## Circuit Connections
-![Uploading image.png…]()
+<img width="1192" height="570" alt="image" src="https://github.com/user-attachments/assets/bc75d89e-2805-4ab1-8a98-a41bc0629f04" />
 
 
 ### Slot 1 Pushbutton
@@ -403,6 +403,11 @@ The status of each parking slot, number of available spaces, parking condition, 
 - Residential parking management
 
 ---
+## Output
+
+<img width="1192" height="570" alt="image" src="https://github.com/user-attachments/assets/711418cb-ef1d-45e3-8576-b007d5ee0ec6" />
+
+
 
 ## Result
 
